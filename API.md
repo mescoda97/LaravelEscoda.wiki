@@ -30,5 +30,5 @@ Aquesta response retorna les dades en format JSON, però podria tenir altres for
 | Param | Values | Description |
 | ------------- | ------------- | ------------- |
 | status | "OK" / "ERROR"  | Estat intern de la consulta/acció |
-| vivendes  | integer  | Llistat de vivendes amb la seva informació corresponent |
+| vivendes  | integer  | Llistat de vivendes d'un barri en concret |
 | id  | integer  | ID del barri del que volem saber les seves dades |
