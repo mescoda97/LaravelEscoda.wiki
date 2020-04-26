@@ -34,6 +34,13 @@ Aquesta response retorna les dades en format JSON, però podria tenir altres for
 | id  | integer  | ID del barri del que volem saber les seves dades |
 
 
+
+
+
+
+
+
+
 # edit
 
 Al ser una crida GET, els paràmetres han d'anar a la URL. Si fos POST, anirien afegits en el cos de la request:
