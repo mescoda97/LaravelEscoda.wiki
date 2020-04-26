@@ -34,7 +34,6 @@ Aquesta response retorna les dades en format JSON, però podria tenir altres for
 | id  | integer  | ID del barri del que volem saber les seves dades |
 
 
-***
 
 # edit
 
