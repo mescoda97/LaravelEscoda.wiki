@@ -8,6 +8,30 @@ Tenim les següents crides:
 * /vivendes/show/edit
 
 
+# index
+
+Al ser una crida GET, els paràmetres han d'anar a la URL. Si fos POST, anirien afegits en el cos de la request:
+
+| Request |
+| ------------- |
+| GET /vivendes |
+
+| Description |
+| ------------- |
+| Llista de les vivendes amb tota la seva informació |
+
+
+Aquesta response retorna les dades en format JSON, però podria tenir altres formats (XML, plain text):
+
+| Response : JSON |
+| ------------- |
+| GET /vivendes |
+
+| Description |
+| ------------- |
+| Retorna tot el llistat de les vivendes amb la seva informació corresponent |
+
+
 # show
 
 Al ser una crida GET, els paràmetres han d'anar a la URL. Si fos POST, anirien afegits en el cos de la request:
@@ -37,8 +61,6 @@ Aquesta response retorna les dades en format JSON, però podria tenir altres for
 
 # edit
 
-Al ser una crida GET, els paràmetres han d'anar a la URL. Si fos POST, anirien afegits en el cos de la request:
-
 | Request |
 | ------------- |
 | GET /vivendes/show/edit/{id} |
@@ -48,7 +70,6 @@ Al ser una crida GET, els paràmetres han d'anar a la URL. Si fos POST, anirien 
 | id  | integer  | ID del barri del que volem saber les seves dades |
 
 
-Aquesta response retorna les dades en format JSON, però podria tenir altres formats (XML, plain text):
 
 | Response : JSON |
 | ------------- |
